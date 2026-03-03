@@ -1,0 +1,52 @@
+.cabecalho {
+    display: flex;
+    background-color: bisque;
+    border: 2px darkblue;
+    border-style: solid;
+    border-width: 3px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.rufus {
+    display: flex;
+    background-color: lightskyblue;
+    justify-content: center;
+    padding-left: 50px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: darkred;
+
+}
+
+body {
+    background-color: lightgray;
+}
+
+
+table,
+tr,
+td,
+th {
+    margin-left: auto;
+    margin-right: auto;
+    color: red;
+    border: dashed 2px;
+    
+}
+
+
+.yaki {
+    display: flex;
+    background-color: bisque;
+    justify-content: space-between;
+    text-align: center;
+
+}
+
+
+p.text2 {
+    color: black;
+    text-align: center;
+    font-size: 30px;
+    padding-left: 90px;
+}
